@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Techvio demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+  <div class="cortina-esq"></div>
+  <div class="cortina-dir"></div>
+  <div id="preloader">
+    <div class="load"></div>
+  </div>
+  <div id="content">
+    <header class="tv-navbar">
+        <div class="tv-inner">
+
+            <div class="logo">
+                <img src="imagens/logo.png" class="logo-img" id="logo">
+                <img src="imagens/logo-black.png" class="logo-img2">
+            </div>
+
+            <!-- DESKTOP NAV -->
+            <ul class="tv-desktop-nav">
+                <li class="dsk-item has-drop">
+                    <a class="dsk-link" href="#">Home</a>
+                    <ul class="tv-dropdown">
+                        <li><a href="#">Home 1</a></li>
+                        <li><a href="#">Home 2 – Business Services</a></li>
+                        <li><a href="#">Home 3 – IT Startups</a></li>
+                        <li><a href="#">Home 4 – IT Solutions</a></li>
+                        <li><a href="#">Home 5 – Cyber Security</a></li>
+                        <li><a href="#">Home 6 – Data Science</a></li>
+                    </ul>
+                </li>
+                <li class="dsk-item"><a class="dsk-link" href="#">About</a></li>
+                <li class="dsk-item has-drop">
+                    <a class="dsk-link" href="#">Services</a>
+                    <ul class="tv-dropdown">
+                        <li><a href="#">Services 1</a></li>
+                        <li><a href="#">Services 2</a></li>
+                        <li><a href="#">Services 3</a></li>
+                        <li><a href="#">Services 4</a></li>
+                        <li><a href="#">Services Details</a></li>
+                    </ul>
+                </li>
+                <li class="dsk-item has-drop">
+                    <a class="dsk-link" href="#">Portfolio</a>
+                    <ul class="tv-dropdown">
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Portfolio Details</a></li>
+                    </ul>
+                </li>
+                <li class="dsk-item has-drop">
+                    <a class="dsk-link" href="#">Pages</a>
+                    <ul class="tv-dropdown">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </li>
+                <li class="dsk-item has-drop">
+                    <a class="dsk-link" href="#">Blogs</a>
+                    <ul class="tv-dropdown">
+                        <li><a href="#">Blogs Grid</a></li>
+                        <li><a href="#">Blog Right Sidebar</a></li>
+                        <li><a href="#">Blog Details</a></li>
+                    </ul>
+                </li>
+                <li class="dsk-item"><a class="dsk-link" href="#">Contact</a></li>
+            </ul>
+
+            <button class="tv-toggler" id="toggler" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="tv-mobile-nav" id="mobileNav" aria-label="Menu mobile">
+
+                <div class="mob-item">
+                    <div class="mob-row" onclick="toggleSub('sub-home', this)">
+                        <span>Home</span>
+                        <button class="mob-plus" tabindex="-1">+</button>
+                    </div>
+                    <div class="mob-sub" id="sub-home">
+                        <a href="#">Home 1</a>
+                        <a href="#">Home 2 – Business Services</a>
+                        <a href="#">Home 3 – IT Startups</a>
+                        <a href="#">Home 4 – IT Solutions</a>
+                        <a href="#">Home 5 – Cyber Security</a>
+                        <a href="#">Home 6 – Data Science</a>
+                    </div>
+                </div>
+
+                <div class="mob-item">
+                    <a class="mob-row" href="#">About Us</a>
+                </div>
+
+                <div class="mob-item">
+                    <div class="mob-row" onclick="toggleSub('sub-services', this)">
+                        <span>Services</span>
+                        <button class="mob-plus" tabindex="-1">+</button>
+                    </div>
+                    <div class="mob-sub" id="sub-services">
+                        <a href="#">Services 1</a>
+                        <a href="#">Services 2</a>
+                        <a href="#">Services 3</a>
+                        <a href="#">Services 4</a>
+                        <a href="#">Services Details</a>
+                    </div>
+                </div>
+
+                <div class="mob-item">
+                    <div class="mob-row" onclick="toggleSub('sub-portfolio', this)">
+                        <span>Portfolio</span>
+                        <button class="mob-plus" tabindex="-1">+</button>
+                    </div>
+                    <div class="mob-sub" id="sub-portfolio">
+                        <a href="#">Portfolio</a>
+                        <a href="#">Portfolio Details</a>
+                    </div>
+                </div>
+
+                <div class="mob-item">
+                    <div class="mob-row" onclick="toggleSub('sub-pages', this)">
+                        <span>Pages</span>
+                        <button class="mob-plus" tabindex="-1">+</button>
+                    </div>
+                    <div class="mob-sub" id="sub-pages">
+                        <a href="#">About Us</a>
+                        <a href="#">Team</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Terms &amp; Conditions</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+
+                <div class="mob-item">
+                    <div class="mob-row" onclick="toggleSub('sub-blog', this)">
+                        <span>Blog</span>
+                        <button class="mob-plus" tabindex="-1">+</button>
+                    </div>
+                    <div class="mob-sub" id="sub-blog">
+                        <a href="#">Blogs Grid</a>
+                        <a href="#">Blog Right Sidebar</a>
+                        <a href="#">Blog Details</a>
+                    </div>
+                </div>
+
+                <div class="mob-item">
+                    <a class="mob-row" href="#">Contact</a>
+                </div>
+                
+            </nav>
+            <li class="nav-item">
+              <a href=""><button class="buton"><span class="btn-text">Get Started</span></button></a>
+            </li>
+        </div>
+    </header>
+    <div class="main">
+      <div id="particles-js"></div>
+      <div class="mm">
+        <div class="left-part">
+          <div class="scmd">
+            <img src="imgs/facebook3.svg" class="sc">
+            <img src="imgs/twitter-x.svg" class="sc">
+            <img src="imgs/instagram.svg" class="sc">
+            <img src="imgs/youtube.svg" class="sc">
+          </div>
+          <h2 class="tt">Best IT Solutions &amp;</h2>
+          <h2 class="tt">Businnes Services for</h2>
+          <h2 class="tt">Your Company</h2>
+          <p class="p">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore assumenda pariatur eveniet, at
+            nemo itaque vel cum.</p>
+          <div class="twinbtn">
+            <a href=""><button class="bts"><span>Our Services</span></button></a>
+            <a href=""><button class="btb"><span>Contact Us</span></button></a>
+          </div>
+        </div>
+        <div class="right-part-main-img">
+          <img src="imgs/home-font.png" class="b">
+        </div>
+      </div>
+      <img src="imgs/home-bottom-shape.png" alt="" class="nuvem">
+    </div>
+    <div class="services">
+      <h4 class="services-subtitle">WHAT WE PROVIDE</h4>
+      <h2 class="services-title">Our Services</h2>
+
+      <div class="container">
+
+        <div class="card">
+          <img src="imagens/icon-1.png" class="crd-img">
+          <div class="fstcrdinf">
+            <h3 class="h3"><strong>Web Development</strong></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quasi facere assumenda voluptas</p>
+            <div class="read-service">
+              <img src="imgs/arrow-right-short.svg" class="read-img-service">
+              <h4 class="read-more">Read More</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="imagens/icon-2.png" class="crd-img">
+          <div class="fstcrdinf">
+            <h3 class="h3"><strong>Digital Marketing</strong></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quasi facere assumenda voluptas</p>
+            <div class="read-service">
+              <img src="imgs/arrow-right-short.svg" class="read-img-service">
+              <h4 class="read-more">Read More</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="imagens/icon-3.png" class="crd-img">
+          <div class="fstcrdinf">
+            <h3 class="h3"><strong>Startup Solutions</strong></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quasi facere assumenda voluptas</p>
+            <div class="read-service">
+              <img src="imgs/arrow-right-short.svg" class="read-img-service">
+              <h4 class="read-more">Read More</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="imagens/icon-4.png" class="crd-img">
+          <div class="fstcrdinf">
+            <h3 class="h3"><strong>Networking Services</strong></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quasi facere assumenda voluptas</p>
+            <div class="read-service">
+              <img src="imgs/arrow-right-short.svg" class="read-img-service">
+              <h4 class="read-more">Read More</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="imagens/icon-5.png" class="crd-img">
+          <div class="fstcrdinf">
+            <h3 class="h3"><strong>SEO Optimization</strong></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quasi facere assumenda voluptas</p>
+            <div class="read-service">
+              <img src="imgs/arrow-right-short.svg" class="read-img-service">
+              <h4 class="read-more">Read More</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="imagens/icon-6.png" class="crd-img">
+          <div class="fstcrdinf">
+            <h3 class="h3"><strong>Apps Development</strong></h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quasi facere assumenda voluptas</p>
+            <div class="read-service">
+              <img src="imgs/arrow-right-short.svg" class="read-img-service">
+              <h4 class="read-more">Read More</h4>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <div class="about">
+      <div class="info-about" style="margin-top: 100px; margin-bottom: 150px;">
+        <div class="hs">
+          <h4 style="font-size: 1rem; font-family: 'Dosis', sans-serif; color: #ff9800; font-weight: bold;">ABOUT OUR
+            COMPANY</h4>
+          <h2 style="font-size: 2.1rem; font-family: 'Dosis', sans-serif; font-weight: 700; margin-top: 10px;">Providing
+            Your Business With A<br>Quality IT Service is Our Passion</h2>
+        </div>
+        <p style="margin-top: 30px;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br> Quisquam vel ex
+          fugit,
+          magni iure doloremque harum
+          cupiditate</p>
+        <div class="skill">
+          <div class="skill-title">
+            <span>IT Consulting</span>
+            <span>90%</span>
+          </div>
+          <div class="progress">
+            <div class="minha-barra barra-1"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">
+            <span>Cloud Solutions</span>
+            <span>75%</span>
+          </div>
+          <div class="progress">
+            <div class="minha-barra barra-2"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">
+            <span>Managed IT Service</span>
+            <span>85%</span>
+          </div>
+          <div class="progress">
+            <div class="minha-barra barra-3"></div>
+          </div>
+        </div>
+        <div class="btn-about">
+          <a href="#"><button class="btn-about2">Learn More</button></a>
+        </div>
+      </div>
+      <div class="img-about" style="margin-top: 100px; margin-bottom: 150px;">
+        <img src="imgs/about.jpg" class="img-about2">
+      </div>
+    </div>
+    <div class="choose" style="margin-top: 100px;">
+      <div class="img-choose">
+        <img src="imgs/choose-1.png" class="img-choose2">
+      </div>
+      <div class="info-choose">
+        <h3 style="font-size: 1rem; font-family: 'Dosis', sans-serif; color: #ff9800; font-weight: bold;">WHY CHOOSE
+          US?
+        </h3>
+        <h2 style="font-size: 2.1rem; font-family: 'Dosis', sans-serif; font-weight: 700; margin-top: 10px;">Safeguard
+          Your Brand With Cyber</h2>
+        <h2 style="font-size: 2.1rem; font-family: 'Dosis', sans-serif; font-weight: 700; margin-top: 10px;">Securt
+          and IT
+          Solutions</h2>
+        <p style="line-height: 2.2; margin-top: 10px;">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Obcaecati,
+          quo. Voluptate <br>illo maiores voluptas,
+          quibusdam nemo.</p>
+        <div class="botoes" style="margin-top: 15px;">
+          <div class="btn-left">
+            <button class="btn-no-link">Remove IT Assistance</button>
+            <button class="btn-no-link">Managed IT Service</button>
+            <button class="btn-no-link">Pratice IT Management</button>
+          </div>
+          <div class="btn-right">
+            <button class="btn-no-link">Cloud Services</button>
+            <button class="btn-no-link">IT Security Services</button>
+            <button class="btn-no-link">Solving IT Problems</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="trust-left">
+        <h4 style="font-size: 1rem; font-family: 'Dosis', sans-serif; color: #ff9800; font-weight: bold;">WHY TRUST
+          US?
+        </h4>
+        <h2 class="h2">Achive Digital Transformation For</h2>
+        <h2 class="h2">Your Retail Business Services</h2>
+        <p style="line-height: 2.2;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste ut
+          quibusdam,<br>repudiandae quae dolor
+          molestias
+          esse!</p>
+        <div class="botoes2">
+          <div class="btt-left">
+            <button class="btt-no-link">Protect your Business</button>
+            <button class="btt-no-link">Data Security</button>
+            <button class="btt-no-link">Running your Bussines</button>
+          </div>
+          <div class="btt-right">
+            <button class="btt-no-link">Network Security</button>
+            <button class="btt-no-link">Small Business Owners</button>
+            <button class="btt-no-link">Network Monitoring</button>
+          </div>
+        </div>
+      </div>
+      <div class="trust-right"><img src="imgs/choose-2.png" class="trst-img"></div>
+    </div>
+    <div class="portfolio">
+      <h4>RECENT WORKS</h4>
+      <h2>Our Portfolio</h2>
+      <div class="portfolio-btn">
+        <button class="btn-prtflio1" data-filtro="all">All</button>
+        <button class="btn-prtflio" data-filtro="branding">Branding</button>
+        <button class="btn-prtflio" data-filtro="application">Application</button>
+        <button class="btn-prtflio" data-filtro="webdesign">Web Design</button>
+        <button class="btn-prtflio" data-filtro="photography">Photography</button>
+      </div>
+      <div class="portfolio-cards">
+        <div class="card1">
+
+          <div class="subcards" data-categoria="branding">
+            <img src="imagens/portfolio-1.jpg" alt="" class="img-card-prtflio">
+            <div class="info-card-prtflio">
+              <div class="left-part-portfolio">
+                <h4>App Store | Social Media</h4>
+                <h3>Creative Web Design</h3>
+              </div>
+              <div class="right-part">
+                <img src="imgs/arrow-right.svg" alt="" class="img_da_seta_prtflio">
+              </div>
+            </div>
+          </div>
+
+          <div class="subcards" data-categoria="photography">
+            <img src="imagens/portfolio-2.jpg" alt="" class="img-card-prtflio">
+            <div class="info-card-prtflio">
+              <div class="left-part-portfolio">
+                <h4>App Store | Social Media</h4>
+                <h3>Creative Web Design</h3>
+              </div>
+              <div class="right-part">
+                <img src="imgs/arrow-right.svg" alt="" class="img_da_seta_prtflio">
+              </div>
+            </div>
+          </div>
+
+          <div class="subcards" data-categoria="branding webdesign">
+            <img src="imagens/portfolio-3.jpg" alt="" class="img-card-prtflio">
+            <div class="info-card-prtflio">
+              <div class="left-part-portfolio">
+                <h4>App Store | Social Media</h4>
+                <h3>Creative Web Design</h3>
+              </div>
+              <div class="right-part">
+                <img src="imgs/arrow-right.svg" alt="" class="img_da_seta_prtflio">
+              </div>
+            </div>
+          </div>
+
+          <div class="subcards" data-categoria="webdesign">
+            <img src="imagens/portfolio-4.jpg" alt="" class="img-card-prtflio">
+            <div class="info-card-prtflio">
+              <div class="left-part-portfolio">
+                <h4>App Store | Social Media</h4>
+                <h3>Creative Web Design</h3>
+              </div>
+              <div class="right-part">
+                <img src="imgs/arrow-right.svg" alt="" class="img_da_seta_prtflio">
+              </div>
+            </div>
+          </div>
+
+          <div class="subcards" data-categoria="application">
+            <img src="imagens/portfolio-5.jpg" alt="" class="img-card-prtflio">
+            <div class="info-card-prtflio">
+              <div class="left-part-portfolio">
+                <h4>App Store | Social Media</h4>
+                <h3>Creative Web Design</h3>
+              </div>
+              <div class="right-part">
+                <img src="imgs/arrow-right.svg" alt="" class="img_da_seta_prtflio">
+              </div>
+            </div>
+          </div>
+
+          <div class="subcards" data-categoria="application photography">
+            <img src="imagens/portfolio-6.jpg" alt="" class="img-card-prtflio">
+            <div class="info-card-prtflio">
+              <div class="left-part-portfolio">
+                <h4>App Store | Social Media</h4>
+                <h3>Creative Web Design</h3>
+              </div>
+              <div class="right-part">
+                <img src="imgs/arrow-right.svg" alt="" class="img_da_seta_prtflio">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="contador">
+      <div class="c1">
+        <h1>0 +</h1>
+        <h2 class="cntdr-h2">Years Helping Business</h2>
+      </div>
+      <div class="c2">
+        <h1>0 +</h1>
+        <h2 class="cntdr-h2">Working Employees</h2>
+      </div>
+      <div class="c3">
+        <h1>0 +</h1>
+        <h3 class="cntdr-h2">Complete Projects</h3>
+      </div>
+      <div class="c4">
+        <h1>0 +</h1>
+        <h2 class="cntdr-h2">Happy Customers</h2>
+      </div>
+    </div>
+    <div class="testimonial">
+      <h4
+        style="font-family: 'dosis', sans-serif; font-size: 1rem; font-weight: bold; color: #ff9800; text-align: center;">
+        OUR TESTIMONIAL</h4>
+      <h2 style="font-family: 'dosis', sans-serif; font-size: 2.5rem; font-weight: bold; text-align: center;">
+        Client Feedback</h2>
+
+      <div class="owl-carousel owl-theme client" style="margin-top: 40px;">
+        <div class="client-card">
+          <div class="star-img" style="padding: 20px; display: flex; gap: 20px; justify-content: center;">
+            <img src="imgs/star-fill.svg" alt="" class="img-start"><img src="imgs/star-fill.svg" alt=""
+              class="img-start"><img src="imgs/star-fill.svg" alt="" class="img-start"><img src="imgs/star-fill.svg"
+              alt="" class="img-start"><img src="imgs/star-fill.svg" alt="" class="img-start">
+          </div>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero possimus odit alias
+            maiores? Assumenda quo, quis illo labore exercitationem id placeat repellat quam vel autem quidem rem iure
+            sint dolor?</p>
+          <div class="img-wrapper">
+            <img src="imagens/testimonial-1.jpg" alt="" class="client-img1">
+          </div>
+          <h3 style="font-family: 'Dosis', sans-serif; font-size: 1.3rem; font-weight: bold; padding-top: 20px;">
+            Saabir
+            al-Obeid</h3>
+          <h4 style="font-family: 'Dosis', sans-serif; font-size: 1.2rem; color: mediumpurple;">Turkey</h4>
+        </div>
+        <div class="client-card1">
+          <div class="star-img" style="padding: 20px; display: flex; gap: 20px; justify-content: center;">
+            <img src="imgs/star-fill.svg" alt="" class="img-start"><img src="imgs/star-fill.svg" alt=""
+              class="img-start"><img src="imgs/star-fill.svg" alt="" class="img-start"><img src="imgs/star-fill.svg"
+              alt="" class="img-start"><img src="imgs/star-fill.svg" alt="" class="img-start">
+          </div>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero possimus odit alias
+            maiores? Assumenda quo, quis illo labore exercitationem id placeat repellat quam vel autem quidem rem iure
+            sint dolor?</p>
+          <div class="img-wrapper">
+            <img src="imagens/testimonial-2.jpg" alt="" class="client-img1">
+          </div>
+          <h3 style="font-family: 'Dosis', sans-serif; font-size: 1.3rem; font-weight: bold; padding-top: 20px;">Zahra
+            Burnet</h3>
+          <h4 style="font-family: 'Dosis', sans-serif; font-size: 1.2rem; color: mediumpurple;">United States</h4>
+        </div>
+        <div class="client-card2">
+          <div class="star-img" style="padding: 20px; display: flex; gap: 20px; justify-content: center;">
+            <img src="imgs/star-fill.svg" alt="" class="img-start"><img src="imgs/star-fill.svg" alt=""
+              class="img-start"><img src="imgs/star-fill.svg" alt="" class="img-start"><img src="imgs/star-fill.svg"
+              alt="" class="img-start"><img src="imgs/star-fill.svg" alt="" class="img-start">
+          </div>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero possimus odit alias
+            maiores? Assumenda quo, quis illo labore exercitationem id placeat repellat quam vel autem quidem rem iure
+            sint dolor?</p>
+          <div class="img-wrapper">
+            <img src="imagens/testimonial-3.jpg" alt="" class="client-img1">
+          </div>
+          <h3 style="font-family: 'Dosis', sans-serif; font-size: 1.3rem; font-weight: bold; padding-top: 20px;">
+            Stevie Wills</h3>
+          <h4 style="font-family: 'Dosis', sans-serif; font-size: 1.2rem; color: mediumpurple;">Germany</h4>
+        </div>
+
+      </div>
+    </div>
+<div class="team">
+        <h4>TEAM MEMBER</h4>
+        <h2>Expert Team</h2>
+        <div class="team-2">
+            <div class="team-members1">
+                <div class="member-wrap">
+                    <img src="imagens/Captura de tela 2026-01-05 073051.png" alt="" class="member">
+                </div>
+                <h3>Ava Farrington</h3>
+                <h4>Founder, CEO</h4>
+                <div class="team-scmd">
+                    <img src="imgs/facebook3.svg" alt="" class="scmg-img">
+                    <img src="imgs/twitter-x.svg" alt="" class="scmg-img">
+                    <img src="imgs/linkedin2.svg" alt="" class="scmg-img">
+                </div>
+            </div>
+
+            <div class="team-members1">
+                <div class="member-wrap">
+                    <img src="imagens/Captura de tela 2026-01-05 073104.png" alt="" class="member">
+                </div>
+                <h3>Kevin Haley</h3>
+                <h4>Co-Founder, CTO</h4>
+                <div class="team-scmd">
+                    <img src="imgs/facebook3.svg" alt="" class="scmg-img">
+                    <img src="imgs/twitter-x.svg" alt="" class="scmg-img">
+                    <img src="imgs/linkedin2.svg" alt="" class="scmg-img">
+                </div>
+            </div>
+
+            <div class="team-members1">
+                <div class="member-wrap">
+                    <img src="imagens/Captura de tela 2026-01-05 073114.png" alt="" class="member">
+                </div>
+                <h3>Alishia Fulton</h3>
+                <h4>Chief Creative Officer</h4>
+                <div class="team-scmd">
+                    <img src="imgs/facebook3.svg" alt="" class="scmg-img">
+                    <img src="imgs/twitter-x.svg" alt="" class="scmg-img">
+                    <img src="imgs/linkedin2.svg" alt="" class="scmg-img">
+                </div>
+            </div>
+
+            <div class="team-members1">
+                <div class="member-wrap">
+                    <img src="imagens/Captura de tela 2026-01-05 073132.png" alt="" class="member">
+                </div>
+                <h3>Lucas Martinez</h3>
+                <h4>Creative Director</h4>
+                <div class="team-scmd">
+                    <img src="imgs/facebook3.svg" alt="" class="scmg-img">
+                    <img src="imgs/twitter-x.svg" alt="" class="scmg-img">
+                    <img src="imgs/linkedin2.svg" alt="" class="scmg-img">
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+    <div class="blog">
+      <h4
+        style="font-family: 'dosis', sans-serif; font-size: 1.1rem; font-weight: bold; color: #ff9800; text-align: center;">
+        BLOG & ARTICLE</h4>
+      <h2 style="font-family: 'dosis', sans-serif; font-size: 2.5rem; font-weight: 800; text-align: center;">Recent
+        Blog
+      </h2>
+      <div class="card-blog">
+        <div class="card-blog-mini">
+          <div class="blog-card1">
+            <img src="imagens/blog-1.jpg" alt="" class="blog-persons">
+            <div class="info-blog">
+              <div class="author">
+                <img src="imgs/person-circle.svg" alt="" class="author-svg">
+                <h3>Author</h3>
+              </div>
+              <div class="date">
+                <img src="imgs/calendar2-check.svg" alt="" class="date-svg">
+                <h3>17 June 2025</h3>
+              </div>
+            </div>
+            <div class="text">
+              <div class="text-h3">
+                <h3 class="h33">Planing for a Safe Return to the</h3>
+                <h3 class="h33">Workplace IT Solutions</h3>
+              </div>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id ratione eos possimus at aut ea, deleniti
+                rerum</p>
+              <div class="read">
+                <img src="imgs/arrow-right-short.svg" class="read-img">
+                <h4>Read More</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card2">
+          <div class="card-blog-mini">
+            <div class="blog-card1">
+              <img src="imagens/blog-2.jpg" alt="" class="blog-persons">
+              <div class="info-blog">
+                <div class="author">
+                  <img src="imgs/person-circle.svg" alt="" class="author-svg">
+                  <h3>Author</h3>
+                </div>
+                <div class="date">
+                  <img src="imgs/calendar2-check.svg" alt="" class="date-svg">
+                  <h3>17 June 2025</h3>
+                </div>
+              </div>
+              <div class="text">
+                <div class="text-h3">
+                  <h3 class="h33">Planing for a Safe Return to the</h3>
+                  <h3 class="h33">Workplace IT Solutions</h3>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id ratione eos possimus at aut ea,
+                  deleniti
+                  rerum</p>
+                <div class="read">
+                  <img src="imgs/arrow-right-short.svg" class="read-img">
+                  <h4>Read More</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card3">
+          <div class="card-blog-mini">
+            <div class="blog-card1">
+              <img src="imagens/blog-3.jpg" alt="" class="blog-persons">
+              <div class="info-blog">
+                <div class="author">
+                  <img src="imgs/person-circle.svg" alt="" class="author-svg">
+                  <h3>Author</h3>
+                </div>
+                <div class="date">
+                  <img src="imgs/calendar2-check.svg" alt="" class="date-svg">
+                  <h3>17 June 2025</h3>
+                </div>
+              </div>
+              <div class="text">
+                <div class="text-h3">
+                  <h3 class="h33">Planing for a Safe Return to the</h3>
+                  <h3 class="h33">Workplace IT Solutions</h3>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id ratione eos possimus at aut ea,
+                  deleniti
+                  rerum</p>
+                <div class="read">
+                  <img src="imgs/arrow-right-short.svg" class="read-img">
+                  <h4>Read More</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="customers">
+      <h4
+        style="font-family: 'dosis', sans-serif; font-size: 1rem; font-weight: bold; color: #ff9800; text-align: center;">
+        TRUSTED BY OVER 1500</h4>
+      <h2 style="font-family: 'dosis', sans-serif; font-size: 2.5rem; font-weight: 800; text-align: center;">Ours
+        Customers</h2>
+      <div class="frst-customers" style="margin-top: 6%;">
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-1.png" alt="" class="customers-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-2.png" alt="" class="customers-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-3.png" alt="" class="customers-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-4.png" alt="" class="customers-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-5.png" alt="" class="customers-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-6.png" alt="" class="customerss-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-7.png" alt="" class="customerss-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-8.png" alt="" class="customerss-img">
+        </div>
+        <div class="frst-customers3">
+          <img src="imagens/logos/client-9.png" alt="" class="customerss-img">
+        </div>
+      </div>
+    </div>
+    <div class="work">
+      <h4>WANT TO WORK WITH US?</h4>
+      <h2>Digital Transform & Grow Your Business</h2>
+      <p style="color: white; padding-top: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro
+        minima
+        excepturi et doloribus, omnis magnam <br>qui recusandae veritatis quis voluptatum ad amet voluptates iusto
+        corrupti hic nulla autem natus beatae.</p>
+      <div class="work-btn">
+        <button class="work-btn1"><span class="btn-text">Call Now</span></button>
+        <button class="work-btn2">Contact Us</button>
+      </div>
+    </div>
+    <div class="contact">
+      <h4
+        style="text-align: center; font-size: 1.1rem; font-family: 'Dosis', sans-serif; color: #ff9800; font-weight: bold;">
+        LET'S TALK</h4>
+      <h2 style="text-align: center; font-size: 2.2rem; font-family: 'Dosis', sans-serif; font-weight: 900;">Contact
+        Us
+      </h2>
+      <div class="box">
+        <div class="box1">
+
+          <img src="imagens/contact.jpg" alt="" class="contact-img">
+          <p>We provide estimates by phone, email, or at your home. The </p>
+          <p>estimate is completely free! Fill out the form, call us <span style="color: mediumpurple;">080 707</span>
+          </p>
+          <p><span style="color: mediumpurple;">555-321</span> or <span
+              style="color: mediumpurple;">random@example.com</span>, and leave your telephone</p>
+          <p>number and home address.</p>
+        </div>
+        <div class="box-contact2">
+          <div class="block">
+            <form action="process.php" method="get" class="form1">
+              <input type="text" name="name" id="name" placeholder="Your Name">
+              <input type="email" name="email" id="email" placeholder="Your Email">
+            </form>
+          </div>
+          <div class="block2">
+            <form action="process.php" method="get" class="form2">
+              <input type="text" name="number" id="number" placeholder="Your Phone">
+              <input type="text" name="text" id="text" placeholder="Your Subject">
+              <textarea name="text" id="text" placeholder="Your Message" class="txtarea"></textarea>
+            <button class="btn-contact">Send Message</button>
+            </form>
+            
+          </div>
+          
+        </div>
+      </div>
+    </div>
+    <div class="footer" style="background: #002D52;">
+      <div class="frst-sht">
+        <div class="left-part-sht-footer">
+          <h2 style="font-size: 1.5rem; font-weight: bold; font-family: 'Dosis',sans-serif; color: white;">Sign Up Our
+            Newsletter</h2>
+          <p style="color: white;">We Offer An Informative Monthly Technology Newsletter - Check It Out.</p>
+        </div>
+        <div class="right-part-sht-footer">
+          <form action="/search" method="GET" class="fake-input">
+            <input type="text" name="query" placeholder="Enter Your Email">
+            <button type="submit" class="submit-btn">Subscribe Now</button>
+          </form>
+        </div>
+      </div>
+      <hr>
+      <div class="scnd-sht">
+        <div class="bloco1">
+          <img src="imagens/logo.png" alt="" class="bloco1-img">
+          <p style="margin-top: 25px;">
+
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore
+            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco consectetur laboris.</p>
+          <div class="scmd-footer">
+            <div class="icon">
+              <img src="imgs/facebook2.svg" alt="" class="img normal">
+              <img src="imgs/facebook3.svg" alt="" class="img hover">
+            </div>
+            <div class="icon">
+              <img src="imgs/twitter-x2.svg" alt="" class="img normal">
+              <img src="imgs/twitter-x.svg" alt="" class="img hover">
+            </div>
+            <div class="icon">
+              <img src="imgs/youtube2.svg" alt="" class="img normal">
+              <img src="imgs/youtube.svg" alt="" class="img hover">
+            </div>
+            <div class="icon">
+              <img src="imgs/linkedin.svg" alt="" class="img normal">
+              <img src="imgs/linkedin2.svg" alt="" class="img hover">
+            </div>
+          </div>
+        </div>
+        <div class="bloco2">
+          <h2 style="font-size: 1.2rem; font-family: 'Dosis', sans-serif; font-weight: bold;">Our Services</h2>
+          <hr class="hr-bloco2">
+          <nav class="service-bloco2">
+            <a href="#">Startup Solutions</a>
+            <a href="">Web Development</a>
+            <a href="">Networking Services</a>
+            <a href="">SEO Optimization</a>
+            <a href="">Apps Development</a>
+          </nav>
+        </div>
+        <div class="bloco3">
+          <h2 style="font-size: 1.2rem; font-family: 'Dosis', sans-serif; font-weight: bold;">Useful Links</h2>
+          <hr class="hr-bloco2">
+          <nav class="service-bloco3">
+            <a href="#">About Us</a>
+            <a href="#">Case Study</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+          </nav>
+        </div>
+        <div class="bloco4">
+          <h2 style="font-size: 1.2rem; font-family: 'Dosis', sans-serif; font-weight: bold;">Contact Info</h2>
+          <hr class="hr-bloco4">
+          <div class="info-bloco4-footer" style="margin-top: 25px;">
+            <img src="imgs/phone_in_talk_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="phone-footer">
+            <div class="h3s">
+              <h3>Phone</h3>
+              <h3 class="h33">080 707 555-321</h3>
+            </div>
+          </div>
+          <div class="info-bloco4-footer" style="margin-top: 5px;">
+            <img src="imgs/envelope.svg" alt="" class="phone-footer">
+            <div class="h3s">
+              <h3>Email</h3>
+              <h3 class="h3-footer">demo@example.com</h3>
+            </div>
+          </div>
+          <div class="info-bloco4-footer" style="margin-top: 5px;">
+            <img src="imgs/location_on_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="phone-footer">
+            <div class="h3s">
+              <h3>Address</h3>
+              <h3 class="h0">526 Melrose Street, Water Mill, 11976 New York</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <div class="last-sht">
+        <div class="rightsss">
+          <img src="imgs/c-circle.svg" alt="" class="cprght">
+          <p style="margin: 3px; color: white;"> 2025 Techvio - All Rights Reserved.</p>
+        </div>
+        <div class="terms">
+          <p class="pp">Terms & Conditions</p>
+          <p>|</p>
+          <p class="pp">Privacy Policy</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <script src="animation.js"></script>
+</body>
+
+</html>
